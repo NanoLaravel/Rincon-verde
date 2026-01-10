@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">Rincon-verde</string>
+  <!-- Home -->
+  <string name="home_header_title">Descubre tu pueblo</string>
+  <string name="home_header_subtitle">Clima perfecto • Naturaleza exuberante</string>
+  <string name="home_top_places">Top lugares</string>
+  <string name="home_image_description">Vista panorámica del pueblo</string>
+
+  <string name="app_name">Rincon-verde</string>
+  <string name="home_title">Rincón Verde</string>
+  <string name="home_subtitle">Descubre lo mejor de nuestra región</string>
+
+  <!-- Categories -->
+  <string name="category_activity">Qué hacer</string>
+  <string name="category_food">Dónde comer</string>
+  <string name="category_stay">Dónde dormir</string>
+  <string name="category_favorites">Favoritos</string>
 </resources>

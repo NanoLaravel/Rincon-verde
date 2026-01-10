@@ -67,7 +67,16 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.hilt.navigation.compose)
     implementation(libs.hilt.android)
-    ksp(libs.hilt.compiler)
+    implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.compose.runtime)
+    implementation(libs.androidx.compose.foundation.layout)
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.compose.material3)
+    implementation(libs.androidx.compose.ui.text)
+    implementation(libs.compose.material.icons.extended)
+  implementation(libs.androidx.compose.ui.graphics)
+  ksp(libs.hilt.compiler)
+    ksp(libs.kotlin.metadata.jvm)
 
     //dependencias de testing
     testImplementation(libs.junit)

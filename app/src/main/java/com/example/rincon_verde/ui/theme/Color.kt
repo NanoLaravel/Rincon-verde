@@ -2,10 +2,20 @@ package com.example.rincon_verde.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// PRINCIPAL (naturaleza / verde)
+val GreenPrimary = Color(0xFF059669)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// SECUNDARIO (energía / naranja)
+val OrangeSecondary = Color(0xFFF97316)
+
+// ACENTO (agua / cielo)
+val BlueAccent = Color(0xFF0284C7)
+
+// FONDOS
+val BackgroundLight = Color(0xFFF9FAFB)
+val SurfaceLight = Color(0xFFFFFFFF)
+
+// TEXTO
+val TextPrimary = Color(0xFF111827)
+val TextSecondary = Color(0xFF6B7280)
+
